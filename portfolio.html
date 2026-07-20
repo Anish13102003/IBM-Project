@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anish Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Task 1 & 2 -->
+<nav id="home">
+    <div class="profile">
+        <h2>Anish M</h2>
+        <p>✉ anishpalani1310@gmail.com</p>
+        <p>📞 6381845045</p>
+        <a href="https://www.linkedin.com/in/anish-m-a749a1382" target="_blank">💼 LinkedIn</a>
+        <br><br>
+        <a href="https://github.com/Anish13102003" target="_blank">🐙 GitHub</a>
+    </div>
+
+    <div class="menu">
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#recommendations">Recommendations</a>
+    </div>
+</nav>
+
+<!-- Task 3 -->
+<section id="about" class="about">
+    <img src="images/profile.png" alt="Profile">
+
+    <div>
+        <h1>Hi, I'm Anish 👋</h1>
+
+        <p>
+            I am a Java Full Stack Developer and a fresher passionate
+            about building web applications and backend systems.
+            Enthusiastic B.Tech IT graduate with strong fundamentals in software development.
+            I have knowledge of Java, JDBC, Servlets, JSP,
+            MySQL, HTML, CSS and JavaScript.Contributed to open-source projects on GitHub.
+        </p>
+    </div>
+</section>
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-container">
+
+    <div class="skill-card">
+      <img src="images/html.png" alt="HTML">
+      <h3>HTML</h3>
+    </div>
+
+    <div class="skill-card">
+      <img src="images/js.png" alt="JavaScript">
+      <h3>JavaScript</h3>
+    </div>
+
+    <div class="skill-card">
+      <img src="images/java.png" alt="Java">
+      <h3>Java</h3>
+    </div>
+
+    <div class="skill-card">
+      <img src="images/css.png" alt="CSS">
+      <h3>CSS</h3>
+    </div>
+
+    <div class="skill-card">
+      <img src="images/mysql.png" alt="MySQL">
+      <h3>MySQL</h3>
+    </div>
+
+  </div>
+</section>
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="project-card">
+
+    <img src="images/voice-email.png">
+
+    <div>
+        <h3>Voice Based Email System</h3>
+
+        <p>
+            Developed a voice-based email system that allows users to compose,
+            send, read, and manage emails using voice commands and speech recognition.
+        </p>
+    </div>
+
+</div>
+
+<hr>
+
+<div class="project-card">
+
+    <img src="images/vehicle.png">
+
+    <div>
+        <h3>Smart Vehicle Tracking System</h3>
+
+        <p>
+            Designed and developed a real-time vehicle tracking system using GPS
+            and IoT to monitor location, speed and movement with live alerts.
+        </p>
+    </div>
+
+</div>
+
+<hr>
+
+<div class="project-card">
+
+    <img src="images/security.png">
+
+    <div>
+        <h3>trustRelay – Secure Data Transfer System</h3>
+
+        <p>
+            Built a secure platform that enables encrypted file sharing with
+            authentication and protected transmission.
+        </p>
+    </div>
+
+</div>
+
+<hr>
+
+<div class="project-card">
+
+    <img src="images/learning.png">
+
+    <div>
+        <h3>Learning Journey</h3>
+
+        <p>
+            Developed a web application that helps users explore learning paths,
+            track progress and access learning resources.
+        </p>
+    </div>
+
+</div>
+
+<hr>
+
+<div class="project-card">
+
+    <img src="images/student.png">
+
+    <div>
+        <h3>Student Management System</h3>
+
+        <p>
+            Developed a Java-based application using JDBC and MySQL to manage
+            student records with CRUD operations.
+        </p>
+    </div>
+
+</div>
+
+</section>
+<section id="certificates">
+    <h2 class="section-title">Certificates</h2>
+    <div class="certificate-section">
+
+    <ul>
+        <li>Python Internship</li><a href="https://github.com/Anish13102003/Certificates.git" target="_blank">View Here</a>
+        <li>Java Full Stack</li><a href="https://github.com/Anish13102003/Certificates.git" target="_blank">View Here</a>
+        <li>IBM Skills Network</li><a href="https://github.com/Anish13102003/Certificates.git" target="_blank">View Here</a>
+    </ul>
+    </div>
+</section>
+<!-- Task 6 -->
+<section id="recommendations">
+    <h2 class="heading">Recommendations</h2>
+
+    <div id="all_recommendations">
+
+        <div class="recommendation">
+"Anish is a quick learner with strong problem-solving skills and a passion for software development." 
+       </div>
+
+        <div class="recommendation">
+"Anish consistently delivers quality work and demonstrates dedication to achieving project goals."    
+    </div>
+
+        <div class="recommendation">
+"Anish is a collaborative team player who is always eager to learn and adapt to new technologies."       
+ </div>
+
+    </div>
+</section>
+
+<!-- Task 7 -->
+<section class="form-section">
+
+    <h2>Leave a Recommendation</h2>
+
+    <input type="text" placeholder="Name (Optional)" id="name">
+
+    <textarea id="new_recommendation"
+        placeholder="Message"></textarea>
+
+    <button onclick="addRecommendation()">
+        Submit
+    </button>
+
+</section>
+
+<!-- Task 8 -->
+<a href="#home" class="home-icon">
+    ⬆
+</a>
+
+<!-- Task 9 -->
+<div id="popup" class="popup">
+    <p>Thank you for submitting a recommendation!</p>
+    <button onclick="closePopup()">OK</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

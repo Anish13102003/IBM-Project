@@ -1,0 +1,169 @@
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+nav{
+    background:#7600bc;
+    color:white;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.profile a{
+    color:white;
+    text-decoration:none;
+    
+    
+}
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+}
+
+.menu a:hover{
+    font-weight:bold;
+    text-decoration:underline;
+    cursor:pointer;
+}
+
+.heading{
+    color:#7600bc;
+    margin-left:50px;
+}
+
+.about{
+    display:flex;
+    align-items:center;
+    padding:40px;
+}
+
+.about img{
+    width:250px;
+    margin-right:40px;
+}
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.skill-card{
+    width:180px;
+    text-align:center;
+    padding:20px;
+    border-radius:12px;
+    background:white;
+    box-shadow:0px 3px 10px rgba(0,0,0,0.15);
+}
+
+.skill-card img{
+    width:100px;
+    height:100px;
+}
+
+.skill-card h3{
+    margin-top:15px;
+}
+.certificate-section{
+    font-size:16px;
+    margin-bottom:20px;
+    line-height:1.5;
+    padding-left:40px;
+}
+.section-title{
+    color:#7600bc;
+    font-size:30px;
+    margin-left:50px;
+}
+
+.project-card{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    padding:20px 60px;
+}
+
+.project-card img{
+    width:120px;
+    height:120px;
+    border-radius:15px;
+}
+
+.project-card h3{
+    font-size:25px;
+    margin-bottom:10px;
+}
+
+.project-card p{
+    font-size:20px;
+    line-height:1.6;
+}
+
+hr{
+    width:90%;
+    margin:auto;
+    border:1px solid #ddd;
+}
+
+.recommendation{
+    width:300px;
+    border:1px solid lightgray;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 2px 5px lightgray;
+}
+
+.form-section{
+    padding:40px;
+    text-align:center;
+}
+
+input{
+    width:300px;
+    padding:10px;
+    margin:10px;
+}
+
+textarea{
+    width:300px;
+    height:120px;
+    display:block;
+    margin:auto;
+    padding:10px;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 30px;
+    color:#7600bc;
+    border:2px solid #7600bc;
+    background:white;
+}
+
+.home-icon{
+    position:fixed;
+    right:30px;
+    bottom:30px;
+    text-decoration:none;
+    background:#7600bc;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    font-size:25px;
+}
+
+.popup{
+    display:none;
+    position:fixed;
+    top:40%;
+    left:40%;
+    background:#e5b9ff;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+}
